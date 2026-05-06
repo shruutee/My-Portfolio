@@ -1,8 +1,6 @@
 /**
- * Contient tous les textes en français
+ * Contient tous les textes en francais
  */
-
-// TODO CHECK LA TRADUCTION
 
 const textsFr = {
   loading: {
@@ -10,53 +8,72 @@ const textsFr = {
   },
   hero: {
     social: {
-      altGit: "Icône du réseau social GitHub",
-      altLinkedin: "Icône du réseau social LinkedIn",
-      altMail: "Icône du réseau social Email",
+      altGit: "Icone du reseau social GitHub",
+      altLinkedin: "Icone du reseau social LinkedIn",
+      altMail: "Icone du reseau social Email",
     },
     nav: {
       backToTop: "Retour en haut",
-      about: "À propos",
+      about: "A propos",
       projects: "Projets",
-      skills: "Compétences",
+      skills: "Competences",
     },
     hi: "Salut, je suis",
-    arthur: "Arthur Rasera",
+    name: "Shruti Sharma",
   },
   about: {
     altPicture: "Photo de profil",
-    desc: "Salut, je suis un jeune ingénieur logiciel diplômé de l'Ensimag. J'aime travailler sur divers projets pour explorer différents environnements techniques et résoudre toutes sortes de problèmes.",
-    seeCV: "Cliquez pour voir mon CV",
+    desc: (
+      <>
+        <p>
+          Hi, I'm Shruti - I design and build digital experiences. A Computer
+          Science student and aspiring software engineer, passionate about
+          creating modern, interactive, and user-focused applications.
+        </p>
+        <p className="mt-3">
+          I enjoy turning ideas into real-world projects - from building 3D web
+          experiences to developing intelligent systems like AI-based simulators.
+          My focus is on writing clean code, solving complex problems, and
+          continuously improving my skills in Data Structures, Algorithms, and
+          modern web technologies.
+        </p>
+        <p className="mt-3">
+          I'm currently working on projects that combine creativity + technology,
+          aiming to build impactful solutions that stand out.
+        </p>
+      </>
+    ),
+    seeCV: "Voir mon CV",
     timeline: {
-      ensimag: {
-        name: "Ensimag",
-        desc: "Spécialisation en ingénierie des systèmes d'information",
-        date: "2022 - 2025",
+      education: {
+        name: "C. V. Raman Global University",
+        desc: "Computer Science Engineering",
+        date: "2023 - 2027",
       },
-      oxyl: {
-        name: "Oxyl",
-        desc: "Stage / Intelligence Artificielle / DevOps / Développement logiciel",
-        date: "2024",
+      location: {
+        name: "Software Development Journey",
+        desc: "Frontend Development / Java / Problem Solving",
+        date: "2025 - Present",
       },
-      upc: {
-        name: "Université polytechnique de Catalogne",
-        desc: "Échange universitaire / Cours en anglais",
-        date: "2024 - 2025",
+      web: {
+        name: "Projects & Innovation",
+        desc: "3D Portfolio / AI-Based Applications / Real-World Projects",
+        date: "2025 - Present",
       },
-      sopra: {
-        name: "Sopra Steria",
-        desc: "Stage / Développement SAP / Intelligence Artificielle",
-        date: "2025",
+      problemSolving: {
+        name: "Continuous Learning",
+        desc: "Data Structures & Algorithms (Striver Sheet) / Modern Web Tech",
+        date: "2025 - Present",
       },
     },
   },
   projects: {
-    seeMore: "Cliquez pour étendre",
+    seeMore: "Cliquez pour etendre",
     noDescription: "Aucune description disponible.",
     altProjects: "Illustration de projet",
   },
   skills: {
-    altSkills: "Icône représentant",
+    altSkills: "Icone representant",
   },
   footer: {
     mail: "Email",

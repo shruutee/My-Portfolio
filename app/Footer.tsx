@@ -60,7 +60,7 @@ function Footer() {
       <div className="pointer-events-auto absolute bottom-0 flex h-9 w-full flex-row items-center justify-evenly">
         {/* Nom Prénom */}
         <span className={cn(fontJersey15.className, "text-xl lg:text-3xl")}>
-          {texts.hero.arthur}
+          {texts.hero.name}
         </span>
         <div className="h-1/2 w-px bg-white-1 md:opacity-0"></div>
         <div
@@ -72,19 +72,19 @@ function Footer() {
           {/* Media Github */}
           <FooterMedia
             name={texts.footer.git}
-            href="https://github.com/Raseraa0/"
+            href="https://github.com/shruutee"
           />
 
           {/* Media Linkedin */}
           <FooterMedia
             name={texts.footer.linkedin}
-            href="https://fr.linkedin.com/in/arthur-rasera"
+            href="https://www.linkedin.com/in/shrutisharma92345/"
           />
 
           {/* Media Mail */}
           <FooterMedia
             name={texts.footer.mail}
-            href="mailto:raserarthur71@gmail.com"
+            href="mailto:shruti100905@gmail.com"
           />
         </div>
       </div>

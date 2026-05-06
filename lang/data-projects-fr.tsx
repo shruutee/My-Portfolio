@@ -6,35 +6,42 @@ import wallpaperGeneratorImg from "../public/img/projects/WallpaperGenerator.png
 import neuralNetworkFromScratchImg from "../public/img/projects/NeuralNetwork.png";
 import rayTracingImg from "../public/img/projects/RayTracing.png";
 
-//TODO check la traduction
-
 const projects = [
   {
     id: 1,
-    title: "Générateur de fond d’écran",
+    title: "JobSim AI",
     description:
-      "Génère une image composée d’une mosaïque d’images données, ici des pochettes d’albums de musique. Les pochettes sont triées par couleur et arrangées dans un ordre spécifique pour produire le résultat final.",
+      "AI-based interview and job simulation platform built to simulate real interview environments, help users practice problem-solving and communication, and support realistic job preparation through AI-driven responses.",
     image_path: wallpaperGeneratorImg,
-    link: "https://github.com/Raseraa0/Wallpaper",
+    link: "#",
     color: "#c2410c",
   },
   {
     id: 2,
-    title: "Réseau de neurones depuis zéro",
+    title: "3D Interactive Portfolio",
     description:
-      "Implémentation d’un réseau de neurones sans utiliser de bibliothèques d’IA existantes. Le but est de suivre les mêmes principes que Keras avec TensorFlow en Python, à l’aide de différentes couches facilement manipulables.",
+      "Modern developer portfolio with 3D elements, smooth animations, responsive UI, and a premium personal-brand experience focused on performance and user experience.",
     image_path: neuralNetworkFromScratchImg,
-    link: "https://github.com/Raseraa0/NeuralNetworkFromScratch",
+    link: "#",
     color: "#0f766e",
   },
   {
     id: 3,
-    title: "Ray tracing",
+    title: "Java-Based Applications",
     description:
-      "Développement d’un système de ray tracing. L’objectif est de simuler des objets et une caméra dans un espace 3D, puis de reconstruire de manière réaliste ce que la caméra percevrait en ajustant textures, couleurs ou motifs.",
+      "Core programming and problem-solving projects built in Java from 2024 to 2025, strengthening OOP concepts, logic building, clean code, and efficient solutions.",
     image_path: rayTracingImg,
-    link: "https://github.com/Raseraa0/RayTracing",
+    link: "#",
     color: "#6d28d9",
+  },
+  {
+    id: 4,
+    title: "Frontend Projects",
+    description:
+      "Responsive web development projects from 2025 using HTML, CSS, and JavaScript with a focus on modern UI design, user experience, real-world layouts, and design techniques.",
+    image_path: wallpaperGeneratorImg,
+    link: "#",
+    color: "#2563eb",
   },
 ];
 

@@ -5,47 +5,38 @@
 import type { Metadata } from "next";
 
 const metadataInfos: Metadata = {
-  title: "Arthur Rasera Portfolio | Software Developer",
+  title: "Shruti Sharma Portfolio | Computer Science Student",
   description:
-    "Portfolio of Arthur Rasera, software engineer passionate about web development, artificial intelligence, and SAP systems. Explore my projects, skills, and professional experience.",
+    "Portfolio of Shruti Sharma, a computer science student based in India. Explore her projects, skills, and learning journey.",
   keywords: [
-    "Arthur Rasera",
+    "Shruti Sharma",
+    "computer science student",
+    "India",
     "web developer",
     "portfolio",
     "Next.js",
     "React",
     "artificial intelligence",
-    "SAP development",
-    "DevOps",
     "Python",
     "TypeScript",
     "C++",
-    "software engineer",
   ],
-  authors: [{ name: "Arthur", url: "https://github.com/Raseraa0/" }],
-  creator: "Arthur",
-  publisher: "Arthur",
+  authors: [{ name: "Shruti Sharma" }],
+  creator: "Shruti Sharma",
+  publisher: "Shruti Sharma",
   openGraph: {
-    title: "Arthur Rasera Portfolio | Software Developer",
+    title: "Shruti Sharma Portfolio | Computer Science Student",
     description:
-      "Discover the portfolio of Arthur Rasera: web apps with Next.js, AI projects using Python, low-level and SAP development, and DevOps tools.",
-    url: "https://raseraa0.github.io",
-    siteName: "Arthur Rasera Portfolio",
-    images: [
-      {
-        url: "https://raseraa0.github.io/preview.png", // Replace with your real image URL
-        width: 1856,
-        height: 928,
-        alt: "Preview of Arthur Rasera's developer portfolio",
-      },
-    ],
+      "Discover the portfolio of Shruti Sharma: computer science projects, web development work, and learning highlights from India.",
+    url: "https://shruti-sharma.github.io",
+    siteName: "Shruti Sharma Portfolio",
     locale: "en_US",
     type: "website",
   },
   icons: {
-    icon: "favicon.png", //TODO etre sur licon marche
+    icon: "favicon.png",
   },
-  metadataBase: new URL("https://raseraa0.github.io"),
+  metadataBase: new URL("https://shruti-sharma.github.io"),
 };
 
 export default metadataInfos;

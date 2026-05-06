@@ -74,7 +74,7 @@ function Hero({ parallaxRef }: Props) {
       {/* Nom et prénom */}
       <Name
         speed={-4}
-        text={texts.hero.arthur}
+        text={texts.hero.name}
         className="translate-y-[-20px] text-6xl text-blue-7 lg:translate-y-[-30px] lg:text-8xl"
       />
 

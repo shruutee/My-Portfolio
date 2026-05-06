@@ -44,6 +44,7 @@ function Projects() {
   const [project1Ref, project1Visible] = useOnScreen<HTMLDivElement>();
   const [project2Ref, project2Visible] = useOnScreen<HTMLDivElement>();
   const [project3Ref, project3Visible] = useOnScreen<HTMLDivElement>();
+  const [project4Ref, project4Visible] = useOnScreen<HTMLDivElement>();
 
   return (
     <ParallaxLayer
@@ -80,6 +81,16 @@ function Projects() {
           className={cn(
             "transition-all delay-[600ms] duration-1000 ease-in-out hover:delay-0 hover:duration-300",
             project3Visible ? "" : "opacity-0",
+          )}
+        />
+        <Project
+          ref={project4Ref}
+          id={4}
+          isExpanded={expandedProjectId === 4}
+          onExpand={handleExpandProject}
+          className={cn(
+            "transition-all delay-[900ms] duration-1000 ease-in-out hover:delay-0 hover:duration-300",
+            project4Visible ? "" : "opacity-0",
           )}
         />
       </div>

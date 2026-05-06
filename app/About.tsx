@@ -4,16 +4,16 @@
  */
 
 import { ParallaxLayer } from "@react-spring/parallax";
-import Image from "next/image";
 import Timeline from "./components/Timeline";
 import "./style/about.css";
 import Button from "./components/Button";
 import Link from "next/link";
+import Image from "next/image";
 import { useOnScreen } from "./hooks/useOnScreen";
 import { cn } from "@/lib/utils";
 import SocialMedia from "./components/SocialMedia";
 
-import selfieImg from "../public/img/selfie_v1.jpg";
+import profilePhoto from "../public/img/profile-shruti.jpeg";
 import githubBadge from "../public/img/social_media/github-badge.svg";
 import linkedinBadge from "../public/img/social_media/linkedin-badge.svg";
 import mailBadge from "../public/img/social_media/mail-badge.svg";
@@ -29,7 +29,7 @@ import { useLanguage } from "./contexts/language-context";
 function About() {
   // Références pour l'apparition au scroll
   const [aboutRef, aboutVisible] = useOnScreen<HTMLDivElement>();
-  const [imgRef, imgVisible] = useOnScreen<HTMLImageElement>();
+  const [imgRef, imgVisible] = useOnScreen<HTMLDivElement>();
   const [descRef, descVisible] = useOnScreen<HTMLDivElement>();
   const [cvRef, cvVisible] = useOnScreen<HTMLButtonElement>();
   const [contactRef, contactVisible] = useOnScreen<HTMLDivElement>();
@@ -59,25 +59,32 @@ function About() {
           aboutVisible ? "" : "opacity-0",
         )}
       >
-        <div className="lg:gap0 m-px flex flex-col items-center justify-evenly gap-8 rounded-2xl bg-blue-9/95 py-8 lg:h-full  lg:py-0 dark:bg-blue-1/85">
+        <div className="lg:gap0 m-px flex flex-col items-center justify-evenly gap-5 rounded-2xl bg-blue-9/95 py-7 lg:h-full lg:py-0 dark:bg-blue-1/85">
           {/* Photo de profil */}
-          <Image
+          <div
             ref={imgRef}
             id="img-selfie"
-            src={selfieImg}
-            alt={texts.about.altPicture}
-            placeholder="blur"
             className={cn(
-              "w-40 rounded-full transition-all duration-500 ease-in-out lg:w-64",
+              "relative flex h-40 w-40 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-blue-6 to-blue-1 text-6xl font-bold text-white-1 shadow-[0_0_30px] shadow-blue-1/40 transition-all duration-500 ease-in-out lg:h-64 lg:w-64 lg:text-8xl",
               imgVisible ? "" : "translate-x-40 opacity-0",
             )}
-          />
+            aria-label={texts.about.altPicture}
+          >
+            <Image
+              src={profilePhoto}
+              alt={texts.about.altPicture}
+              placeholder="blur"
+              fill
+              sizes="(min-width: 1024px) 256px, 160px"
+              className="object-cover object-[center_28%]"
+            />
+          </div>
 
           {/* Description de moi même */}
           <div
             ref={descRef}
             className={cn(
-              "mx-12 max-w-[400px] text-sm transition-all duration-500 ease-in-out lg:text-base",
+              "mx-12 max-w-[400px] text-[11px] leading-snug transition-all duration-500 ease-in-out lg:text-[13px]",
               descVisible ? "" : "-translate-x-40 opacity-0",
             )}
           >
@@ -85,7 +92,7 @@ function About() {
           </div>
 
           {/* Bouton qui fait télécharger le CV */}
-          <Link href="/CV_RASERA_Arthur_FR.pdf" target="_blank">
+          <Link href="/Shruti-Sharma-CV.pdf" target="_blank">
             <Button
               ref={cvRef}
               text={texts.about.seeCV}
@@ -107,7 +114,7 @@ function About() {
               <SocialMedia
                 svgSrc={githubBadge}
                 num="1"
-                href="https://github.com/Raseraa0/"
+                href="https://github.com/shruutee"
                 alt={texts.hero.social.altGit}
               />
             </div>
@@ -117,7 +124,7 @@ function About() {
               <SocialMedia
                 svgSrc={linkedinBadge}
                 num="2"
-                href="https://fr.linkedin.com/in/arthur-rasera"
+                href="https://www.linkedin.com/in/shrutisharma92345/"
                 alt={texts.hero.social.altLinkedin}
               />
             </div>
@@ -127,7 +134,7 @@ function About() {
               <SocialMedia
                 svgSrc={mailBadge}
                 num="3"
-                href="mailto:raserarthur71@gmail.com"
+                href="mailto:shruti100905@gmail.com"
                 alt={texts.hero.social.altMail}
               />
             </div>

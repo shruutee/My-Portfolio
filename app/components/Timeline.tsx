@@ -188,34 +188,34 @@ function Timeline({ className = "" }: Props) {
           : "-translate-y-20 opacity-0 lg:-translate-x-20 lg:-translate-y-0",
       )}
     >
-      {/* Etape ensimag */}
+      {/* Education step */}
       <TimelineStep
-        name={texts.about.timeline.ensimag.name}
-        desc={texts.about.timeline.ensimag.desc}
-        date={texts.about.timeline.ensimag.date}
+        name={texts.about.timeline.education.name}
+        desc={texts.about.timeline.education.desc}
+        date={texts.about.timeline.education.date}
         isFirst
       />
 
-      {/* Etape Oxyl */}
+      {/* Location step */}
       <TimelineStep
-        name={texts.about.timeline.oxyl.name}
-        desc={texts.about.timeline.oxyl.desc}
-        date={texts.about.timeline.oxyl.date}
+        name={texts.about.timeline.location.name}
+        desc={texts.about.timeline.location.desc}
+        date={texts.about.timeline.location.date}
         right
       />
 
-      {/* Etape UPC */}
+      {/* Web development step */}
       <TimelineStep
-        name={texts.about.timeline.upc.name}
-        desc={texts.about.timeline.upc.desc}
-        date={texts.about.timeline.upc.date}
+        name={texts.about.timeline.web.name}
+        desc={texts.about.timeline.web.desc}
+        date={texts.about.timeline.web.date}
       />
 
-      {/* Etape Sopra */}
+      {/* Problem solving step */}
       <TimelineStep
-        name={texts.about.timeline.sopra.name}
-        desc={texts.about.timeline.sopra.desc}
-        date={texts.about.timeline.sopra.date}
+        name={texts.about.timeline.problemSolving.name}
+        desc={texts.about.timeline.problemSolving.desc}
+        date={texts.about.timeline.problemSolving.date}
         right
         isLast
       />

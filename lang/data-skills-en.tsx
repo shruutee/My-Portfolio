@@ -1,118 +1,121 @@
 /**
- * Contient toutes les informations relatives au skills.
+ * Contains all skill information.
  */
 
-import dockerImg from "../public/img/skills/docker.svg";
 import gitImg from "../public/img/skills/git.svg";
-import odataImg from "../public/img/skills/odata.svg";
-import sapImg from "../public/img/skills/sap.svg";
-import csharpImg from "../public/img/skills/csharp.svg";
 import cppImg from "../public/img/skills/cpp.svg";
 import javaImg from "../public/img/skills/java.svg";
 import cImg from "../public/img/skills/c.svg";
 import reactImg from "../public/img/skills/react.svg";
 import nodeImg from "../public/img/skills/node.svg";
 import typescriptImg from "../public/img/skills/typescript.svg";
-import pytorchImg from "../public/img/skills/pytorch.svg";
-import tensorflowImg from "../public/img/skills/tensorflow.svg";
-import pythonImg from "../public/img/skills/python.svg";
-
-//TODO check la traduction
 
 const skills = [
   {
     id: 1,
-    title: "Artificial Intelligence",
-    subSkills: [
-      {
-        name: "Python",
-        image: pythonImg,
-      },
-      {
-        name: "TensorFlow",
-        image: tensorflowImg,
-      },
-      {
-        name: "PyTorch",
-        image: pytorchImg,
-      },
-    ],
-  },
-  {
-    id: 2,
-    title: "Web development",
-    subSkills: [
-      {
-        name: "TypeScript",
-        image: typescriptImg,
-      },
-      {
-        name: "Node.Js",
-        image: nodeImg,
-      },
-      {
-        name: "React",
-        image: reactImg,
-      },
-    ],
-  },
-  {
-    id: 5,
-    title: "Low-level development",
-    subSkills: [
-      {
-        name: "C",
-        image: cImg,
-      },
-    ],
-  },
-  {
-    id: 4,
-    title: "Object-Oriented",
+    title: "Programming Languages",
     subSkills: [
       {
         name: "Java",
         image: javaImg,
       },
       {
-        name: "C++",
+        name: "JavaScript",
+        image: typescriptImg,
+      },
+      {
+        name: "Problem Solving",
         image: cppImg,
       },
+    ],
+  },
+  {
+    id: 2,
+    title: "Frontend Development",
+    subSkills: [
       {
-        name: "C#",
-        image: csharpImg,
+        name: "HTML5",
+        image: cImg,
+      },
+      {
+        name: "CSS3",
+        image: cImg,
+      },
+      {
+        name: "Tailwind CSS",
+        image: reactImg,
       },
     ],
   },
   {
-    id: 3,
-    title: "SAP Development",
+    id: 5,
+    title: "Backend & Database",
     subSkills: [
       {
-        name: "ABAP",
-        image: sapImg,
+        name: "Node.js Basics",
+        image: nodeImg,
       },
       {
-        name: "OData",
-        image: odataImg,
+        name: "JDBC",
+        image: javaImg,
       },
       {
-        name: "SAP Fiori",
-        image: sapImg,
+        name: "SQL",
+        image: cImg,
       },
     ],
   },
   {
-    id: 6,
-    title: "DevOps & Tools",
+    id: 4,
+    title: "Development Tools",
     subSkills: [
+      {
+        name: "VS Code",
+        image: gitImg,
+      },
       {
         name: "Git",
         image: gitImg,
       },
       {
-        name: "Docker",
-        image: dockerImg,
+        name: "GitHub",
+        image: gitImg,
+      },
+    ],
+  },
+  {
+    id: 3,
+    title: "Frameworks & Libraries",
+    subSkills: [
+      {
+        name: "React.js",
+        image: reactImg,
+      },
+      {
+        name: "Three.js",
+        image: reactImg,
+      },
+      {
+        name: "React Three Fiber",
+        image: reactImg,
+      },
+    ],
+  },
+  {
+    id: 6,
+    title: "Learning & Other",
+    subSkills: [
+      {
+        name: "DSA",
+        image: cppImg,
+      },
+      {
+        name: "REST APIs Basics",
+        image: nodeImg,
+      },
+      {
+        name: "3D Models",
+        image: reactImg,
       },
     ],
   },

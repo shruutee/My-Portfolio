@@ -1,4 +1,3 @@
-
 /**
  * Contains all English texts
  */
@@ -20,32 +19,51 @@ const textsEn = {
       skills: "Skills",
     },
     hi: "Hi, I'm",
-    arthur: "Arthur Rasera",
+    name: "Shruti Sharma",
   },
   about: {
     altPicture: "Profile picture",
-    desc: "Hi, I’m a young software engineer, graduated from Ensimag. I enjoy working on various projects to explore different technical environments and solve all kinds of problems.",
-    seeCV: "Click to view my CV",
+    desc: (
+      <>
+        <p>
+          Hi, I'm Shruti - I design and build digital experiences. A Computer
+          Science student and aspiring software engineer, passionate about
+          creating modern, interactive, and user-focused applications.
+        </p>
+        <p className="mt-3">
+          I enjoy turning ideas into real-world projects - from building 3D web
+          experiences to developing intelligent systems like AI-based simulators.
+          My focus is on writing clean code, solving complex problems, and
+          continuously improving my skills in Data Structures, Algorithms, and
+          modern web technologies.
+        </p>
+        <p className="mt-3">
+          I'm currently working on projects that combine creativity + technology,
+          aiming to build impactful solutions that stand out.
+        </p>
+      </>
+    ),
+    seeCV: "View my CV",
     timeline: {
-      ensimag: {
-        name: "Ensimag",
-        desc: "Information Systems Engineering specialization",
-        date: "2022 - 2025",
+      education: {
+        name: "C. V. Raman Global University",
+        desc: "Computer Science Engineering",
+        date: "2023 - 2027",
       },
-      oxyl: {
-        name: "Oxyl",
-        desc: "Internship / Artificial Intelligence / DevOps / Software Development",
-        date: "2024",
+      location: {
+        name: "Software Development Journey",
+        desc: "Frontend Development / Java / Problem Solving",
+        date: "2025 - Present",
       },
-      upc: {
-        name: "Polytechnic University of Catalonia",
-        desc: "University exchange / Courses in English",
-        date: "2024 - 2025",
+      web: {
+        name: "Projects & Innovation",
+        desc: "3D Portfolio / AI-Based Applications / Real-World Projects",
+        date: "2025 - Present",
       },
-      sopra: {
-        name: "Sopra Steria",
-        desc: "Internship / SAP Development / Artificial Intelligence",
-        date: "2025",
+      problemSolving: {
+        name: "Continuous Learning",
+        desc: "Data Structures & Algorithms (Striver Sheet) / Modern Web Tech",
+        date: "2025 - Present",
       },
     },
   },
