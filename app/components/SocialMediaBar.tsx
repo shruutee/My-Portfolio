@@ -4,7 +4,7 @@
  */
 
 import { ParallaxLayer } from "@react-spring/parallax";
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import SocialMedia from "./SocialMedia";
 
 
@@ -31,15 +31,13 @@ type Props = {
  */
 export default function SocialMediaBar({ speed }: Props) {
   // Effectué uniquement au début
-  useEffect(() => {
-    headerSetup();
-  }, );
+  const { texts } = useLanguage();
 
   /**
    * Va mettre en place le suivie de la barre en dessous des badge
    * ainsi que le texte qui décrit la ou pointe la souris.
    */
-  function headerSetup() {
+  const headerSetup = useCallback(() => {
     // Récupération de la barre
     const selecteur = document.getElementById("social-media-selecteur");
 
@@ -102,10 +100,12 @@ export default function SocialMediaBar({ speed }: Props) {
         }
       });
     }
-  }
+  }, [texts.footer.git, texts.footer.linkedin, texts.footer.mail]);
 
   // Récupération du textes
-  const { texts } = useLanguage();
+  useEffect(() => {
+    headerSetup();
+  }, [headerSetup]);
   
   return (
     <ParallaxLayer

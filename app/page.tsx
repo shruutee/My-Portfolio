@@ -31,7 +31,8 @@ export default function Home() {
 
   // Lorsque la page se charge, la variable est à false
   useEffect(() => {
-    setLoading(false);
+    const frame = requestAnimationFrame(() => setLoading(false));
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   // Indicateur pour savoir si on est en haut de la page

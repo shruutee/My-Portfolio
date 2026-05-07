@@ -26,7 +26,7 @@ const textsFr = {
     desc: (
       <>
         <p>
-          Hi, I'm Shruti - I design and build digital experiences. A Computer
+          Hi, I&apos;m Shruti - I design and build digital experiences. A Computer
           Science student and aspiring software engineer, passionate about
           creating modern, interactive, and user-focused applications.
         </p>
@@ -38,7 +38,7 @@ const textsFr = {
           modern web technologies.
         </p>
         <p className="mt-3">
-          I'm currently working on projects that combine creativity + technology,
+          I&apos;m currently working on projects that combine creativity + technology,
           aiming to build impactful solutions that stand out.
         </p>
       </>
